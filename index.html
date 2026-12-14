@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Advanced Developer Portfolio built with CSS Grid, Flexbox, BEM, and Custom Properties." />
+  <title>Gantala Yethendra Sai | Advanced Portfolio</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body class="page">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Flexbox Navigation -->
+  <header class="header">
+    <div class="header__container container">
+      <a href="#hero" class="header__brand">
+        <span class="header__logo-badge">YS</span>
+        <span class="header__brand-text">Yethendra Sai</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary Navigation">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+          <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+          <li class="nav__item"><a href="#gallery" class="nav__link">Gallery</a></li>
+          <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle dark and light color theme"
+          aria-pressed="false"
+        >
+          <span class="theme-toggle__icon" aria-hidden="true">🌙</span>
+          <span class="theme-toggle__label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Grid Shell -->
+  <main id="main-content" class="main-grid">
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="hero__container container">
+        <div class="hero__content animate-fade-up">
+          <span class="hero__eyebrow">B.Tech CSE • Cybersecurity &amp; Full-Stack Developer</span>
+          <h1 class="hero__title">
+            Building Resilient Systems &amp; <span class="hero__title-highlight">Modern Web Interfaces</span>
+          </h1>
+          <p class="hero__subtitle">
+            Focused on secure web architecture, DevSecOps pipelines, blockchain data integrity, and responsive frontend engineering.
+          </p>
+          <div class="hero__cta-group">
+            <a href="#projects" class="btn btn--primary">Explore Projects</a>
+            <a href="#contact" class="btn btn--outline">Get in Touch</a>
+          </div>
+        </div>
+
+        <aside class="hero__card animate-fade-up" aria-label="Developer Quick Stats">
+          <div class="stat-grid">
+            <div class="stat-card">
+              <span class="stat-card__value">10+</span>
+              <span class="stat-card__label">Security &amp; Web Builds</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__value">Grid</span>
+              <span class="stat-card__label">Responsive Layout UI</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__value">BEM</span>
+              <span class="stat-card__label">Modular CSS Architecture</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__value">2</span>
+              <span class="stat-card__label">Dynamic Color Themes</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Technical Pillars (Asymmetric CSS Grid) -->
+    <section id="about" class="section">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__tag">01 / Profile</span>
+          <h2 class="section__title">Engineering Philosophy</h2>
+        </header>
+
+        <div class="about-grid">
+          <article class="about-grid__bio card">
+            <h3 class="card__title">Security-First Frontend &amp; Systems Engineering</h3>
+            <p class="card__text">
+              I combine clean, maintainable user interfaces with rigorous backend and security engineering. From decentralized file verification and automated pentesting pipelines to embedded ROS 2 nodes, every system is built for clarity, speed, and reliability.
+            </p>
+            <ul class="feature-list">
+              <li class="feature-list__item">Mobile-first CSS Grid &amp; Flexbox layout systems</li>
+              <li class="feature-list__item">Zero-dependency custom property design tokens</li>
+              <li class="feature-list__item">Accessible keyboard focus states and reduced-motion compliance</li>
+            </ul>
+          </article>
+
+          <aside id="skills" class="about-grid__skills card">
+            <h3 class="card__title">Core Stack</h3>
+            <div class="tag-cloud">
+              <span class="tag tag--accent">HTML5 &amp; Semantic ARIA</span>
+              <span class="tag tag--accent">CSS Grid &amp; Flexbox</span>
+              <span class="tag tag--accent">BEM Methodology</span>
+              <span class="tag">JavaScript (ES6+)</span>
+              <span class="tag">Next.js &amp; NestJS</span>
+              <span class="tag">Python &amp; ROS 2</span>
+              <span class="tag">DevSecOps &amp; Pentesting</span>
+              <span class="tag">Blockchain Security</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects (Auto-Fit Responsive CSS Grid) -->
+    <section id="projects" class="section section--alt">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__tag">02 / Selected Work</span>
+          <h2 class="section__title">Featured Projects</h2>
+        </header>
+
+        <div class="portfolio-grid">
+          <article class="project-card project-card--featured" data-category="security">
+            <div class="project-card__badge">Featured</div>
+            <h3 class="project-card__title">CyberShield DevSecOps Pipeline</h3>
+            <p class="project-card__desc">
+              Automated continuous penetration testing and static security scanning integrated directly into GitHub Actions CI/CD workflows.
+            </p>
+            <div class="project-card__tech">
+              <span class="tag">GitHub Actions</span>
+              <span class="tag">Security Scanning</span>
+              <span class="tag">Python</span>
+            </div>
+            <a href="https://github.com/saigantala" target="_blank" rel="noopener noreferrer" class="project-card__link">
+              View Repository <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="project-card" data-category="blockchain">
+            <h3 class="project-card__title">Blockchain Data Security</h3>
+            <p class="project-card__desc">
+              Decentralized file integrity verification and tamper-evident audit logging architecture designed for high-assurance document workflows.
+            </p>
+            <div class="project-card__tech">
+              <span class="tag">Blockchain</span>
+              <span class="tag">Cryptography</span>
+              <span class="tag">SRS / Architecture</span>
+            </div>
+            <a href="https://github.com/saigantala/Blockchain-Data-Security" target="_blank" rel="noopener noreferrer" class="project-card__link">
+              View Repository <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="project-card" data-category="fullstack">
+            <h3 class="project-card__title">SecureVault &amp; SecureWallet</h3>
+            <p class="project-card__desc">
+              Full-stack encrypted credential and transaction manager powered by Next.js, NestJS, and PostgreSQL with strict role-based access control.
+            </p>
+            <div class="project-card__tech">
+              <span class="tag">Next.js</span>
+              <span class="tag">NestJS</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+            <a href="https://github.com/saigantala" target="_blank" rel="noopener noreferrer" class="project-card__link">
+              View Repository <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="project-card" data-category="robotics">
+            <h3 class="project-card__title">ROS 2 Surveillance &amp; Kinematics</h3>
+            <p class="project-card__desc">
+              Real-time autonomous surveillance monitoring node and Raspberry Pi 5 computer-vision lane detection prototype.
+            </p>
+            <div class="project-card__tech">
+              <span class="tag">ROS 2</span>
+              <span class="tag">Raspberry Pi 5</span>
+              <span class="tag">OpenCV</span>
+            </div>
+            <a href="https://github.com/saigantala" target="_blank" rel="noopener noreferrer" class="project-card__link">
+              View Repository <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento / Dense CSS Grid Visual Gallery -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__tag">03 / Architecture Showcase</span>
+          <h2 class="section__title">CSS Grid Bento Gallery</h2>
+        </header>
+
+        <div class="gallery-grid">
+          <figure class="gallery-grid__item gallery-grid__item--wide">
+            <div class="gallery-grid__visual gallery-grid__visual--1">
+              <span class="gallery-grid__code">grid-column: span 2</span>
+            </div>
+            <figcaption class="gallery-grid__caption">
+              <strong>12-Column Track System</strong> — Asymmetric spanning for primary dashboard showcases.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-grid__item gallery-grid__item--tall">
+            <div class="gallery-grid__visual gallery-grid__visual--2">
+              <span class="gallery-grid__code">grid-row: span 2</span>
+            </div>
+            <figcaption class="gallery-grid__caption">
+              <strong>Vertical Feature Card</strong> — Multi-row track alignment without fixed heights.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-grid__item">
+            <div class="gallery-grid__visual gallery-grid__visual--3">
+              <span class="gallery-grid__code">var(--accent-color)</span>
+            </div>
+            <figcaption class="gallery-grid__caption">
+              <strong>Design Tokens</strong> — Live theme switching via root custom properties.
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-grid__item">
+            <div class="gallery-grid__visual gallery-grid__visual--4">
+              <span class="gallery-grid__code">::before / :focus-visible</span>
+            </div>
+            <figcaption class="gallery-grid__caption">
+              <strong>Pseudo-Elements</strong> — Decorative layers with zero extra DOM nodes.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section--alt">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-box__info">
+            <span class="section__tag">04 / Connect</span>
+            <h2 class="section__title">Let’s Build Something Secure</h2>
+            <p class="contact-box__text">
+              Open to software engineering internships, cybersecurity collaborations, and full-stack web projects.
+            </p>
+            <div class="contact-box__links">
+              <a href="https://github.com/saigantala" target="_blank" rel="noopener noreferrer" class="nav__link">GitHub (@saigantala)</a>
+              <a href="https://www.linkedin.com/in/gantala-yethendra-sai-40953b312" target="_blank" rel="noopener noreferrer" class="nav__link">LinkedIn Profile</a>
+            </div>
+          </div>
+
+          <form class="contact-form" action="#" method="post" onsubmit="event.preventDefault(); alert('Message validated and ready!');">
+            <div class="contact-form__field">
+              <label for="name" class="contact-form__label">Full Name</label>
+              <input type="text" id="name" name="name" class="contact-form__input" placeholder="Enter your name" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="email" class="contact-form__label">Email Address</label>
+              <input type="email" id="email" name="email" class="contact-form__input" placeholder="you@example.com" required />
+            </div>
+            <div class="contact-form__field">
+              <label for="message" class="contact-form__label">Project Details</label>
+              <textarea id="message" name="message" rows="4" class="contact-form__input" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__container">
+      <p class="footer__copy">&copy; 2026 Gantala Yethendra Sai. Engineered with CSS Grid, Flexbox &amp; BEM.</p>
+      <a href="#hero" class="footer__top-link">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/theme-switcher.js" defer></script>
+</body>
+</html>
